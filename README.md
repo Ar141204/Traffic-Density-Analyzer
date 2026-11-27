@@ -186,6 +186,11 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
+## 👥 Contributors & Credits
+
+*   **Ar141204** - *Lead Author & Developer*
+*   **FIRNAAS AHSAN R** ([@FIRNAAS-AHSAN-R](https://github.com/FIRNAAS-AHSAN-R)) - *Contributor*
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
